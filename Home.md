@@ -1,8 +1,10 @@
 ### Current Roadmap
 ---
-- [x] Database migrations
-- [x] Registration function
-- [x] Login function
+- [x] Database migrations (Released: 0.0.4)
+- [x] Registration function (Released: 0.0.4)
+- [x] Login function (Released: 0.0.4)
+- [ ] Password resets
+- [ ] Verification emails
 - [ ] Manage account function
 - [ ] Remember me function
 - [ ] Two-factor authentication function
