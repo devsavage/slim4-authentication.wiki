@@ -6,7 +6,7 @@
 - [ ] Password resets
 - [ ] Verification emails
 - [ ] Manage account function
-- [ ] Remember me function
+- [x] Remember me function
 - [ ] Two-factor authentication function
 - [ ] Roles/permissions system
 - [ ] Admin portal
