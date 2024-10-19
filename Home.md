@@ -5,7 +5,7 @@
 - [x] Login function (Released: 0.0.4)
 - [x] Password resets
 - [ ] Verification emails
-- [ ] Manage account function
+- [x] Manage account function
 - [x] Remember me function
 - [ ] Two-factor authentication function
 - [ ] Roles/permissions system
